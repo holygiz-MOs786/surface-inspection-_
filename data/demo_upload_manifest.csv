@@ -1,0 +1,13 @@
+filename,label,origin,seed,box_x,box_y,box_w,box_h
+synthetic_demo_normal_001.jpg,normal,synthetic,9000,,,,
+synthetic_demo_normal_002.jpg,normal,synthetic,9001,,,,
+synthetic_demo_normal_003.jpg,normal,synthetic,9002,,,,
+synthetic_demo_scratch_001.jpg,scratch,synthetic,9000,51,32,80,60
+synthetic_demo_scratch_002.jpg,scratch,synthetic,9001,44,77,166,160
+synthetic_demo_scratch_003.jpg,scratch,synthetic,9002,53,0,86,234
+synthetic_demo_pitting_001.jpg,pitting,synthetic,9000,108,67,126,181
+synthetic_demo_pitting_002.jpg,pitting,synthetic,9001,67,132,56,95
+synthetic_demo_pitting_003.jpg,pitting,synthetic,9002,24,146,165,107
+synthetic_demo_rough_001.jpg,rough,synthetic,9000,,,,
+synthetic_demo_rough_002.jpg,rough,synthetic,9001,,,,
+synthetic_demo_rough_003.jpg,rough,synthetic,9002,,,,
